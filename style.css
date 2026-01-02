@@ -1,0 +1,24 @@
+.effiel-tower{
+    padding:10px;
+    border-radius:12px;
+    width:150px;
+    border:1px solid gray
+}
+
+#effiel-img{
+    width:150px;
+    height:150px;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+
+}
+
+.effiel-tower button{
+    padding: 8px 16px;
+    border-radius: 8px;
+    background-color: aquamarine;
+}
+.effiel-tower p{
+    font-style: italic;
+}
+

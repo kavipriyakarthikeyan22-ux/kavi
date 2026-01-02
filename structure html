@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+
+    <head>
+    <title> surya; </title>
+    </head>
+    <body>
+        <header>
+            <span> surya</span>
+            <nav>
+                <a href="./Home.html">Home</a>
+                <a href="./About.html">About</a>
+                <a href="./contact.html">contact</a>
+            </nav>
+        </header>
+        <h1> This is a about page</h1>
+    </body>
+</html>

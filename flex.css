@@ -1,0 +1,25 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.flex-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 50px;
+    background-color: antiquewhite;
+    
+}
+
+.box{
+    width: 150px;
+    height: 150px;
+    background-color: cyan;
+    color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+}
+
